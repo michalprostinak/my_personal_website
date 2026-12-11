@@ -41,11 +41,11 @@ export function parseEntry(source, id, collection) {
     if (
       typeof readDate !== "string" ||
       (readDate &&
-        (!/^\d{4}-\d{2}-\d{2}$/.test(readDate) ||
+        (!/^\d{4}-\d{2}(?:-\d{2})?$/.test(readDate) ||
           !Number.isFinite(Date.parse(readDate)) ||
-          new Date(readDate).toISOString().slice(0, 10) !== readDate))
+          new Date(readDate).toISOString().slice(0, readDate.length) !== readDate))
     )
-      throw Error(id + ": readDate must be a real date in YYYY-MM-DD format.");
+      throw Error(id + ": readDate must be a real date in YYYY-MM or YYYY-MM-DD format.");
     book = { author: meta.author, genre: meta.genre, rating, readDate };
   }
   const body = match[2].trim();

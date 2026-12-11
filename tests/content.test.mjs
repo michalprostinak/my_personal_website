@@ -88,5 +88,11 @@ test("book reviews expose searchable authors, genre, valid ratings and optional 
   );
   assert.throws(() => review("rating: 8"));
   assert.throws(() => review('rating: "five"'));
+  assert.equal(review('readDate: "2026-08"').book.readDate, "2026-08");
+  assert.equal(review('readDate: "2024-02-29"').book.readDate, "2024-02-29");
+  assert.throws(() => review('readDate: "2026-13"'));
+  assert.throws(() => review('readDate: "2026-00"'));
+  assert.throws(() => review('readDate: "2026-8"'));
+  assert.throws(() => review('readDate: "2026-02-29"'));
   assert.throws(() => review('readDate: "2026-02-31"'));
 });

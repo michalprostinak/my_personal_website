@@ -35,8 +35,8 @@ export function BookDetails({ entry }: { entry: ContentEntry }) {
           {book.readDate ? (
             <time dateTime={book.readDate}>
               {new Intl.DateTimeFormat("en-GB", {
-                day: "numeric",
-                month: "short",
+                day: book.readDate.length === 10 ? "numeric" : undefined,
+                month: book.readDate.length === 7 ? "long" : "short",
                 year: "numeric",
                 timeZone: "UTC",
               }).format(new Date(book.readDate))}

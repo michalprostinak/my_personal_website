@@ -72,11 +72,12 @@ underscore). In addition to the shared metadata, books use:
     readDate: "2026-12-06"
 
 Ratings use a 0–5 scale. Leave rating as null until rated, and readDate as an
-empty string until finished. Dates use YYYY-MM-DD. Author and genre are required.
+empty string until finished. Dates use YYYY-MM-DD, or YYYY-MM when only the
+month is known. The page preserves that precision. Author and genre are required.
 Search also matches authors and genres. Review sections are ordinary Markdown:
 summary without spoilers, what you liked, what did not work, and your verdict.
 
-The collections start empty. The hidden Markdown templates are authoring aids
+The hidden Markdown templates are authoring aids
 and are never published. Add your own image and replace all template fields
 before saving a new file without the leading underscore.
 
@@ -123,5 +124,5 @@ Reduced motion disables it. There are no WebGL canvases or continuous background
 animation loops. The clock updates once per minute.
 
 Markdown is rendered during the build, so its parser is not shipped to visitors.
-Recipes, journal and book content load when their app first opens. Illustrations are
-small local SVG files and list images load lazily. System fonts need no download.
+Recipes, journal and book content load when their app first opens. Images are
+served locally and list images load lazily. System fonts need no download.
