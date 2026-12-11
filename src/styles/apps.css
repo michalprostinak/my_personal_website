@@ -110,11 +110,6 @@
   color: var(--muted);
   margin-top: 12px;
 }
-.profile-name {
-  font-size: 14px;
-  color: var(--muted);
-  margin-bottom: 30px;
-}
 .about-app h1 {
   font-size: 36px;
   margin-bottom: 18px;

@@ -1,5 +1,4 @@
 import { usePreferences } from "../hooks/usePreferences";
-import { profile } from "../data/profile";
 import type { AppId } from "../types";
 
 export function About({ open }: { open: (id: AppId) => void }) {
@@ -7,7 +6,6 @@ export function About({ open }: { open: (id: AppId) => void }) {
 
   return (
     <div className="app-page about-app">
-      <p className="profile-name">{profile.name}</p>
       <h1>{t("aboutTitle")}</h1>
       <p className="body-large">
         Hi! I'm Michael, a student from Slovakia interested in technology and
