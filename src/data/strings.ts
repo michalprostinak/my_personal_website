@@ -16,9 +16,7 @@ export const strings = {
   dark: "Dark",
   wallpaper: "Wallpaper",
   motion: "Reduce motion",
-  aboutTitle: "Hey.",
-  aboutText:
-    "I'm into coding and tech. This is my own little website. I'll add more as I go.",
+  aboutTitle: "About me",
   sayHello: "Get in touch",
   contactTitle: "Get in touch.",
   contactIntro: "Find me here.",
