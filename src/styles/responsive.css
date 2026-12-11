@@ -1,0 +1,167 @@
+@media (max-width: 900px) {
+  .app-page {
+    padding: 28px 30px;
+  }
+}
+@media (max-width: 700px) {
+  .menu-bar {
+    height: 40px;
+    padding: 0 10px;
+  }
+  .menu-left,
+  .menu-right {
+    gap: 7px;
+  }
+  .menu-date,
+  .shortcuts-trigger {
+    display: none;
+  }
+  .menu-bar time {
+    font-size: 12px;
+    margin-left: 2px;
+  }
+  .desktop-greeting {
+    top: 38%;
+    left: 18px;
+    right: 18px;
+  }
+  .desktop-greeting h1 {
+    font-size: clamp(32px, 9vw, 48px);
+    letter-spacing: -0.05em;
+  }
+  .dock {
+    padding: 9px 10px 5px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    border-radius: 22px;
+  }
+  .dock-inner {
+    gap: 9px;
+  }
+  .app-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 11px;
+  }
+  .app-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+  .dock-item {
+    padding-bottom: 7px;
+  }
+  .dock-tooltip {
+    display: none;
+  }
+  .window-position,
+  .window-position.maximized {
+    transform: none !important;
+    left: 8px;
+    top: 49px;
+    width: calc(100vw - 16px) !important;
+    height: calc(100dvh - 146px) !important;
+  }
+  .desktop-window {
+    border-radius: 13px;
+  }
+  .window-titlebar {
+    height: 46px;
+    padding: 0 15px;
+    cursor: default;
+  }
+  .traffic-lights {
+    gap: 12px;
+  }
+  .traffic {
+    width: 14px;
+    height: 14px;
+  }
+  .traffic.maximize {
+    display: none;
+  }
+  .app-page {
+    padding: 26px 23px 32px;
+  }
+  .app-heading h1,
+  .about-app h1,
+  .contact-app .app-heading h1 {
+    font-size: 30px;
+  }
+  .body-large {
+    font-size: 17px;
+  }
+  .contact-row {
+    gap: 10px;
+  }
+  .contact-row a {
+    font-size: 14px;
+  }
+  .contact-app {
+    padding-top: 32px;
+  }
+  .menu-popover {
+    top: 48px;
+    right: 8px;
+  }
+  .control-center,
+  .shortcut-help {
+    width: min(332px, calc(100vw - 16px));
+    max-height: calc(100dvh - 64px);
+  }
+}
+@media (max-width: 374px) {
+  .app-icon {
+    width: 42px;
+    height: 42px;
+  }
+  .dock-inner {
+    gap: 7px;
+  }
+  .app-page {
+    padding: 24px 18px 30px;
+  }
+  .control-center {
+    padding: 15px;
+  }
+  .contact-row a {
+    font-size: 13px;
+  }
+}
+@media (max-height: 500px) and (min-width: 701px) {
+  .desktop-greeting {
+    top: 34%;
+  }
+  .dock {
+    bottom: 12px;
+    padding: 7px 10px 4px;
+  }
+  .app-icon {
+    width: 42px;
+    height: 42px;
+  }
+  .app-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+}
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+.reduce-motion .dock-item:hover .app-icon {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .dock-item:hover .app-icon {
+    transform: none;
+  }
+}
